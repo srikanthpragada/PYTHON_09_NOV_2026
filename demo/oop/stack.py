@@ -1,23 +1,29 @@
 class Stack:
 
     def __init__(self):
-        pass
+        self.data = []
 
     def push(self, value):
-        pass
+        self.data.append(value)
 
     def pop(self):
-        pass
+        return self.data.pop()
 
     def clear(self):
-        pass
+        self.data.clear()
 
     def peek(self):
-        pass
+        return self.data[-1]
 
     def length(self):
-        pass
+        return len(self.data)
 
     def isempty(self):
-        pass
+        return len(self.data) == 0
 
+
+s = Stack()
+s.push(10)
+print(s.peek())
+print(s.pop())
+print(s.isempty())
