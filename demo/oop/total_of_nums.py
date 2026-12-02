@@ -7,7 +7,7 @@ while True:
             break
 
         total += num
-    except:
+    except Exception:
         print('Sorry! Invalid number. Try again!')
 
 print('Total :', total)

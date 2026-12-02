@@ -7,6 +7,9 @@ class Stack:
         self.data.append(value)
 
     def pop(self):
+        if self.isempty():
+            raise ValueError('Stack is empty!')
+
         return self.data.pop()
 
     def clear(self):
@@ -23,6 +26,7 @@ class Stack:
 
 
 s = Stack()
+print(s.pop())
 s.push(10)
 print(s.peek())
 print(s.pop())
