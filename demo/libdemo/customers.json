@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "age": 28,
+    "gender": "Male"
+  },
+  {
+    "name": "Priya Reddy",
+    "email": "priya.reddy@example.com",
+    "age": 34,
+    "gender": "Female"
+  },
+  {
+    "name": "Rahul Verma",
+    "email": "rahul.verma@example.com",
+    "age": 41,
+    "gender": "Male"
+  },
+  {
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@example.com",
+    "age": 25,
+    "gender": "Female"
+  },
+  {
+    "name": "Vikram Patel",
+    "email": "vikram.patel@example.com",
+    "age": 37,
+    "gender": "Male"
+  },
+  {
+    "name": "Sneha Nair",
+    "email": "sneha.nair@example.com",
+    "age": 31,
+    "gender": "Female"
+  },
+  {
+    "name": "Karthik Rao",
+    "email": "karthik.rao@example.com",
+    "age": 46,
+    "gender": "Male"
+  },
+  {
+    "name": "Meera Das",
+    "email": "meera.das@example.com",
+    "age": 29,
+    "gender": "Female"
+  },
+  {
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@example.com",
+    "age": 52,
+    "gender": "Male"
+  },
+  {
+    "name": "Kavya Menon",
+    "email": "kavya.menon@example.com",
+    "age": 39,
+    "gender": "Female"
+  }
+]
