@@ -17,4 +17,13 @@ if table is None:
     exit(2)
 
 
-print(table)
+tbody = table.find("tbody")
+rows = tbody.find_all("tr")
+
+for row in rows[:10]:
+   cols = row.find_all("td")
+   name = cols[4].text
+   ratings = float(cols[5].text[:-1])    # ignore % at the end
+   print(f"{name:20}  {ratings:5.2f}")
+
+
