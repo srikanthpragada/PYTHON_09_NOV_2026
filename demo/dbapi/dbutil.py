@@ -1,2 +1,2 @@
 
-DBNAME = r"c:\classroom\python\hr.db"
+DBNAME = r"c:\classroom\nov9\hr.db"
