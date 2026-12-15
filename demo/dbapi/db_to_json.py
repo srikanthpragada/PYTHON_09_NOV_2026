@@ -24,6 +24,6 @@ con.close()
 print(json.dumps(employees)) # list of dict to array of json objects
 
 # Write to file
-f = open("employees.json", "wt")
-json.dump(employees, f)
-f.close()
+with open("employees.json", "wt") as f:
+    json.dump(employees, f)
+
